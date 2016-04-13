@@ -1,17 +1,26 @@
-Research:
-	Design
-		Fonts: Type, Size
-		Colors: Of quote box (options or standard?), of website theme
-		Box size: Mobile/Desktop compatible
-		Social Media Icons
-		Background Icons
-		Q Logo
-	Sources
-		Top 10 news outlets using social media
-		Top article categories by news site (i.e. health/science, political, entertainment)
-	Users
-		Mobile v. Desktop
-		Twitter/FB Trend v. Recent Quotables trend
+Research:  
+
+	Design  
+
+		*Fonts: Type, Size  
+		*Colors: Of quote box (options or standard?), of website theme  
+		*Box size: Mobile/Desktop compatible  
+		*Social Media Icons  
+		*Background Icons  
+		*Q Logo  
+
+	Sources  
+
+		*Top 10 news outlets using social media  
+
+		*Top article categories by news site (i.e. health/science, political, entertainment)  
+
+	Users  
+
+		*Mobile v. Desktop  
+
+		*Twitter/FB Trend v. Recent Quotables trend  
+
 
 Iterate:
 	Q Logo
