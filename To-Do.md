@@ -4,9 +4,9 @@
 * Fonts: Type, Size  
 - Colors: Of quote box (options or standard?), of website theme  
 - Box size: Mobile/Desktop compatible  
-* Social Media Icons  
-* Background Icons  
-* Q Logo  
+* Social Media Icons DONE-ALEXIS
+* Background Icons 
+* Q Logo DONE-ALEXIS
 
 ###Sources  
 * Top 10 news outlets using social media  
@@ -17,13 +17,13 @@
 * Twitter/FB Trend v. Recent Quotables trend  
 
 #Iterate:  
-* Q Logo  
-* Social Media Icons  
+* Q Logo DONE-ALEXIS  
+* Social Media Icons DONE-ALEXIS  
 * Background Icons  
 * Quotable Box  
 
 #Paper Prototype:  
-* Step-by-step/page-by-page of working through Quotable
+* Step-by-step/page-by-page of working through Quotable DRAFTED-ALEXIS
 
 #Analysis:  
 ###10 News Outlets  
